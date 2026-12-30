@@ -4949,3 +4949,68 @@ timestamp,action,symbol,reason,detail
 2026-12-29T14:14:14.845300+00:00,SKIP(exposure),VZ,score=+31,tech=+36 fund=+27 price=$51.33
 2026-12-29T14:14:14.845320+00:00,SKIP(exposure),MMM,score=+31,tech=+36 fund=+27 price=$189.33
 2026-12-29T14:14:14.845340+00:00,SKIP(exposure),CRM,score=+31,tech=-18 fund=+64 price=$156.03
+2026-12-30T13:24:02.182707+00:00,HOLD,AAPL,score=+41 pnl=+10.9%,tech=+27 fund=+50 price=$343.40
+2026-12-30T13:24:02.691045+00:00,HOLD,AMZN,score=+46 pnl=+13.1%,tech=+55 fund=+41 price=$273.99
+2026-12-30T13:24:03.199536+00:00,HOLD,DIS,score=+57 pnl=+6.7%,tech=+55 fund=+59 price=$135.50
+2026-12-30T13:24:03.688258+00:00,HOLD,LLY,score=+28 pnl=-4.1%,tech=-45 fund=+77 price=$1350.39
+2026-12-30T13:24:04.160494+00:00,HOLD,MSFT,score=+55 pnl=+20.0%,tech=+27 fund=+73 price=$461.84
+2026-12-30T13:24:04.661648+00:00,HOLD,SPOT,score=+58 pnl=+3.5%,tech=+36 fund=+73 price=$624.92
+2026-12-30T13:24:05.080788+00:00,HOLD,V,score=+52 pnl=+25.3%,tech=+55 fund=+50 price=$446.89
+2026-12-30T13:24:05.667801+00:00,HOLD,XOM,score=+50 pnl=+13.3%,tech=+36 fund=+59 price=$162.84
+2026-12-30T13:24:05.667995+00:00,UNIVERSE,-,volume-fallback,AI股池已58天未更新(>21天上限) @ universe_ai.json
+2026-12-30T13:24:53.460294+00:00,SKIP(exposure),PLTR,score=+74,tech=+55 fund=+86 price=$208.53
+2026-12-30T13:24:53.460375+00:00,SKIP(exposure),AVGO,score=+68,tech=+55 fund=+77 price=$397.98
+2026-12-30T13:24:53.460441+00:00,SKIP(exposure),APP,score=+68,tech=+55 fund=+77 price=$493.94
+2026-12-30T13:24:53.460482+00:00,SKIP(exposure),ANET,score=+68,tech=+55 fund=+77 price=$232.72
+2026-12-30T13:24:53.460520+00:00,SKIP(exposure),COP,score=+66,tech=+36 fund=+86 price=$139.56
+2026-12-30T13:24:53.460557+00:00,SKIP(exposure),META,score=+65,tech=+55 fund=+73 price=$722.07
+2026-12-30T13:24:53.460601+00:00,SKIP(exposure),APH,score=+65,tech=+45 fund=+77 price=$78.38
+2026-12-30T13:24:53.460641+00:00,SKIP(exposure),NVDA,score=+63,tech=+27 fund=+86 price=$140.11
+2026-12-30T13:24:53.460679+00:00,SKIP(exposure),ISRG,score=+61,tech=+36 fund=+77 price=$432.49
+2026-12-30T13:24:53.460715+00:00,SKIP(exposure),CSCO,score=+61,tech=+36 fund=+77 price=$134.95
+2026-12-30T13:24:53.460785+00:00,SKIP(exposure),PWR,score=+60,tech=+55 fund=+64 price=$669.21
+2026-12-30T13:24:53.460835+00:00,SKIP(exposure),VLO,score=+58,tech=+36 fund=+73 price=$377.71
+2026-12-30T13:24:53.460873+00:00,SKIP(exposure),REGN,score=+58,tech=+36 fund=+73 price=$1048.05
+2026-12-30T13:24:53.460910+00:00,SKIP(exposure),DVN,score=+58,tech=+36 fund=+73 price=$44.12
+2026-12-30T13:24:53.460945+00:00,SKIP(exposure),TXN,score=+57,tech=+27 fund=+77 price=$292.01
+2026-12-30T13:24:53.460979+00:00,SKIP(exposure),GEV,score=+55,tech=+27 fund=+73 price=$809.29
+2026-12-30T13:24:53.461013+00:00,SKIP(exposure),AMD,score=+55,tech=+27 fund=+73 price=$476.95
+2026-12-30T13:24:53.461047+00:00,SKIP(exposure),PSX,score=+53,tech=+36 fund=+64 price=$261.85
+2026-12-30T13:24:53.461081+00:00,SKIP(exposure),ET,score=+53,tech=+36 fund=+64 price=$19.47
+2026-12-30T13:24:53.461114+00:00,SKIP(exposure),GE,score=+52,tech=+55 fund=+50 price=$354.47
+2026-12-30T13:24:53.461150+00:00,SKIP(exposure),GOOGL,score=+52,tech=+27 fund=+68 price=$285.55
+2026-12-30T13:24:53.461183+00:00,SKIP(exposure),GOOG,score=+52,tech=+27 fund=+68 price=$281.75
+2026-12-30T13:24:53.461220+00:00,SKIP(exposure),OKTA,score=+49,tech=+55 fund=+45 price=$242.50
+2026-12-30T13:24:53.461255+00:00,SKIP(exposure),MPC,score=+49,tech=+27 fund=+64 price=$376.57
+2026-12-30T13:24:53.461289+00:00,SKIP(exposure),TPR,score=+46,tech=+55 fund=+41 price=$133.83
+2026-12-30T13:24:53.461407+00:00,SKIP(exposure),MRVL,score=+46,tech=+27 fund=+59 price=$159.62
+2026-12-30T13:24:53.461470+00:00,SKIP(exposure),MA,score=+46,tech=+55 fund=+41 price=$683.18
+2026-12-30T13:24:53.461522+00:00,SKIP(exposure),GS,score=+46,tech=+27 fund=+59 price=$813.62
+2026-12-30T13:24:53.461560+00:00,SKIP(exposure),BE,score=+45,tech=+45 fund=+45 price=$208.51
+2026-12-30T13:24:53.461594+00:00,SKIP(exposure),BP,score=+45,tech=+36 fund=+50 price=$44.27
+2026-12-30T13:24:53.461628+00:00,SKIP(exposure),TMO,score=+44,tech=+55 fund=+36 price=$729.65
+2026-12-30T13:24:53.461660+00:00,SKIP(exposure),SPCX,score=+44,tech=+55 fund=+36 price=$154.50
+2026-12-30T13:24:53.461693+00:00,SKIP(exposure),JPM,score=+44,tech=+27 fund=+55 price=$311.19
+2026-12-30T13:24:53.461726+00:00,SKIP(exposure),IONQ,score=+43,tech=+45 fund=+41 price=$32.05
+2026-12-30T13:24:53.461797+00:00,SKIP(exposure),PANW,score=+42,tech=+36 fund=+45 price=$507.71
+2026-12-30T13:24:53.461845+00:00,SKIP(exposure),CVX,score=+42,tech=+36 fund=+45 price=$215.13
+2026-12-30T13:24:53.461880+00:00,SKIP(exposure),TSM,score=+41,tech=-27 fund=+86 price=$342.59
+2026-12-30T13:24:53.461913+00:00,SKIP(exposure),ORCL,score=+41,tech=+27 fund=+50 price=$115.26
+2026-12-30T13:24:53.461946+00:00,SKIP(exposure),KO,score=+41,tech=+27 fund=+50 price=$94.70
+2026-12-30T13:24:53.461980+00:00,SKIP(exposure),CRWD,score=+41,tech=+55 fund=+32 price=$263.13
+2026-12-30T13:24:53.462013+00:00,SKIP(exposure),CEG,score=+41,tech=+55 fund=+32 price=$278.82
+2026-12-30T13:24:53.462046+00:00,SKIP(exposure),BSX,score=+41,tech=+55 fund=+32 price=$46.01
+2026-12-30T13:24:53.462111+00:00,SKIP(exposure),B,score=+41,tech=-27 fund=+86 price=$35.01
+2026-12-30T13:24:53.462176+00:00,SKIP(exposure),HOOD,score=+38,tech=+27 fund=+45 price=$72.07
+2026-12-30T13:24:53.462255+00:00,SKIP(exposure),SNDK,score=+37,tech=-36 fund=+86 price=$86.52
+2026-12-30T13:24:53.462343+00:00,SKIP(exposure),MU,score=+37,tech=-36 fund=+86 price=$712.35
+2026-12-30T13:24:53.462426+00:00,SKIP(exposure),LRCX,score=+37,tech=-36 fund=+86 price=$181.22
+2026-12-30T13:24:53.462489+00:00,SKIP(exposure),AMAT,score=+37,tech=-36 fund=+86 price=$298.04
+2026-12-30T13:24:53.462543+00:00,SKIP(exposure),PG,score=+36,tech=+36 fund=+36 price=$175.31
+2026-12-30T13:24:53.462594+00:00,SKIP(exposure),SBUX,score=+35,tech=+55 fund=+23 price=$107.82
+2026-12-30T13:24:53.462644+00:00,SKIP(exposure),KLAC,score=+35,tech=-27 fund=+77 price=$139.43
+2026-12-30T13:24:53.462695+00:00,SKIP(exposure),ABT,score=+33,tech=+27 fund=+36 price=$106.98
+2026-12-30T13:24:53.462745+00:00,SKIP(exposure),VZ,score=+31,tech=+36 fund=+27 price=$51.45
+2026-12-30T13:24:53.462822+00:00,SKIP(exposure),PEP,score=+31,tech=+36 fund=+27 price=$141.85
+2026-12-30T13:24:53.462878+00:00,SKIP(exposure),CRM,score=+31,tech=-18 fund=+64 price=$156.29
+2026-12-30T13:24:53.462920+00:00,SKIP(exposure),AKAM,score=+31,tech=+36 fund=+27 price=$122.00
